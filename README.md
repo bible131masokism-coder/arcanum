@@ -169,6 +169,12 @@ The game stores browser saves with IndexedDB and uses localStorage as a fallback
 
 The project supports importing and exporting both character saves and Wizard Hall data.
 
+## Copyright disclaimer (ข้อสงวนสิทธิ์ด้านลิขสิทธิ์)
+
+The project's source code is provided under the license in [`LICENSE`](./LICENSE). Game names, trademarks, and any third-party materials or content remain the property of their respective owners; their inclusion does not imply affiliation with or endorsement by those owners. Please obtain permission from the relevant rights holders before reusing or distributing material not covered by the project license.
+
+ซอร์สโค้ดของโปรเจกต์นี้เผยแพร่ภายใต้เงื่อนไขในไฟล์ [`LICENSE`](./LICENSE) ชื่อเกม เครื่องหมายการค้า และสื่อหรือเนื้อหาของบุคคลที่สามยังคงเป็นทรัพย์สินของเจ้าของสิทธิ์แต่ละราย การปรากฏอยู่ในโปรเจกต์นี้ไม่ได้หมายความว่าเจ้าของสิทธิ์มีส่วนเกี่ยวข้องหรือให้การรับรอง โปรดขออนุญาตจากผู้ถือสิทธิ์ก่อนนำสื่อหรือเนื้อหาที่ไม่ได้อยู่ภายใต้สัญญาอนุญาตของโปรเจกต์นี้ไปใช้ซ้ำหรือเผยแพร่
+
 ## Stack
 
 - Vue 3
